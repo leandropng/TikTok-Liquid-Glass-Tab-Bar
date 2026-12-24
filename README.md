@@ -42,10 +42,9 @@ This project is an unofficial modification of TikTok and is not affiliated with,
 
 Use it at your own risk. The developer is not responsible for any issues that may occur.
 
-## 📌 Credits
+## 📌 Made by
 
-- **TikTok** – Original application
-- **Vector** – Module framework (formerly LSPosed)
+- [**Leandro**](https://github.com/leandropng) - Creator
 - **Claude** – Development assistance
 
 ## ⭐ Support
